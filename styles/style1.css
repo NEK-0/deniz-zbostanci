@@ -1,0 +1,31 @@
+h1{
+    border-bottom: solid 3px rgb(96, 5, 241);
+}
+
+ul{
+list-style-type: none;
+margin: 0;
+padding: 0;
+width: 300px;
+background-color: rgb(219, 219, 238);
+
+}
+
+li a{
+display: block;
+color: black;
+padding: 8px 16px;
+text-decoration: none;
+}
+
+li a:hover{
+background-color: rgb(2, 2, 133);
+color: rgb(179, 203, 224);
+}
+
+.active{
+background-color: rgb(4, 4, 83);
+color: rgb(212, 232, 250);
+
+
+}
