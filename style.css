@@ -1,26 +1,198 @@
-p{ 
-    color: rgb(255, 255, 255);
+/* Genel Sayfa Ayarları */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f0f0f;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
 }
 
-/**/
-
-body{ 
-    background-color: rgb(102, 196, 7);
+/* Logo Alanı */
+.logo {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: left;
+    padding: 60px 0 0 40px;
+    margin: 0;
+    font-size: 38px;
+    letter-spacing: 2px;
 }
 
-h1{ 
-    color: rgb(253, 254, 255);
-    background-color: rgba(0, 0, 0, 0.466);
+.kirmizi {
+    color: #e53935;
+}
+
+/* Üst Menü */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 15px 0;
+    background-color: #0c0c0c;
+    border-bottom: 2px solid #e53935;
     text-align: center;
 }
 
-img{ 
-    width: 40%;
-    height: auto;
-    border:solid 8px rgb(0, 0, 0);
+li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+li a {
     display: block;
+    color: #ffffff;
+    padding: 8px 16px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+li a:hover {
+    color: #e53935;
+    border-bottom: 2px solid #e53935;
+}
+
+.active {
+    color: #e53935;
+    border-bottom: 2px solid #e53935;
+}
+
+/* Başlıklar ve Paragraflar */
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+h2 {
+    border-left: 4px solid #e53935;
+    padding-left: 10px;
+}
+
+p {
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Ana Sayfa */
+.arkaplan {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/arkaplan2.jpeg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.salon h1 {
+    font-size: 38px;
+}
+
+/* Kırmızı Buton Linki */
+.btn {
+    display: inline-block;
+    background-color: #e53935;
+    color: #ffffff;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #c62828;
+}
+
+/* Görseller */
+img {
+    width: 100%;
+    height: auto;
+    border-bottom: 2px solid #e53935;
+}
+
+.salon-gorsel {
+    max-height: 380px;
+    border: 1px solid #2c2c2c;
+}
+
+/* İçerik ve Kutu Tablosu */
+.icerik-kutusu {
+    width: 90%;
     margin-left: auto;
     margin-right: auto;
-    border-radius: 5%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.kart-tablo {
+    width: 100%;
+    border-spacing: 15px;
+}
+
+.kart-kutu {
+    background-color: #1a1a1a;
+    border: 1px solid #2c2c2c;
+    padding: 20px;
+    vertical-align: top;
+    width: 33%;
+}
+
+/* Üyelik ve İletişim Özel Sınıfları */
+.kirmizi-baslik {
+    color: #e53935;
+}
+
+.ortali-kutu {
+    text-align: center;
+}
+
+.one-cikan-paket {
+    border-top: 3px solid #e53935;
+}
+
+.fiyat-yazi {
+    color: #e53935;
+    border-left: none;
+    padding-left: 0;
+}
+
+.yarim-kutu {
+    width: 50%;
+}
+
+/* Program Tablosu */
+.program-tablo {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+    margin-top: 20px;
+}
+
+.program-tablo th, .program-tablo td {
+    border: 1px solid #2c2c2c;
+    padding: 14px;
+    text-align: left;
+}
+
+.program-tablo th {
+    background-color: #e53935;
+    color: #ffffff;
+}
+
+/* Form Alanları */
+label {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"], input[type="tel"], input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #0f0f0f;
+    border: 1px solid #333333;
+    color: #faf5f5;
+    box-sizing: border-box;
 }
 
