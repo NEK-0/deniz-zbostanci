@@ -3,20 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles/style1.css">
+    <title>Fit Life | İletişim</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
-
 <body>
-  <h1>İletişim</h1>
-    <ul>
-  <li><a href="index.html">Anasayfa</a></li>
-  <li><a href="urunler.html">Ürünler</a></li>
-  <li><a class="active" href="iletisim.html">İletşiim</a></li>
-  <li><a href="hakkimizda.html">Hakkımızda</a></li>
-  <li><a href="login.html">Giriş Yap</a></li>
 
-</ul>
+    <h1 class="logo">FIT <span class="kirmizi">LIFE</span></h1>
+    <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="programlar.html">Programlar</a></li>
+        <li><a href="uyelik.html">Üyelik</a></li>
+        <li><a class="active" href="iletisim.html">İletişim</a></li>
+    </ul>
+
+    <div class="icerik-kutusu">
+        <h2>İLETİŞİM VE ÖN KAYIT</h2>
+
+        <table class="kart-tablo">
+            <tr>
+                <td class="kart-kutu yarim-kutu">
+                    <h3 class="kirmizi-baslik">Bize Ulaşın</h3>
+                    <p><b>Adres:</b> Düzce Merkz, Spor Sokak No: 12</p>
+                    <p><b>Telefon:</b> 0 (555) 123 45 67</p>
+                    <p><b>E-posta:</b> @fitlife.com</p>
+                    <p><b>Çalışma Saatleri:</b><br>Hafta İçi: 07:00 - 23:00<br>Hafta Sonu: 09:00 - 21:00</p>
+                </td>
+                <td class="kart-kutu yarim-kutu">
+                    <h3 class="kirmizi-baslik">Ön Kayıt Formu</h3>
+                    <form action="#" method="get">
+                        <label for="ad">Adınız Soyadınız:</label><br>
+                        <input type="text" id="ad" name="ad" placeholder="Adınızı yazın"><br>
+
+                        <label for="tel">Telefon Numaranız:</label><br>
+                        <input type="tel" id="tel" name="tel" placeholder="05XX XXX XX XX"><br>
+
+                        <label>İlgilendiğiniz Branş:</label><br>
+                        <input type="radio" id="fit" name="brans" value="fitness">
+                        <label for="fit">Fitness</label>
+                        <input type="radio" id="boks" name="brans" value="boks">
+                        <label for="boks">Boks</label>
+                        <input type="radio" id="kick" name="brans" value="kickboks">
+                        <label for="kick">Kickboks</label>
+                        <br><br>
+
+                        <input type="submit" value="GÖNDER" class="btn">
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </div>
+
     
+
 </body>
 </html>
